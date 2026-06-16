@@ -1,0 +1,5 @@
+# 绝不要把 API key 提交到 GitHub
+.env
+*.key
+__pycache__/
+*.pyc
